@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Hernández Ramírez Samantha Agali -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#E6E6FA"
+    android:padding="16dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Selecciona un color"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:textColor="#4A148C"
+        android:paddingTop="40dp"
+        android:layout_marginBottom="20dp" />
+
+    <Spinner
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:id="@+id/comboopciones"
+        android:layout_marginBottom="20dp"
+        android:background="#FFFFFF"
+        android:padding="8dp" />
+
+    <EditText
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:id="@+id/textocambio"
+        android:hint="Escribe aquí..."
+        android:padding="12dp"
+        android:textSize="18sp"
+        android:background="#FFFFFF" />
+
+</LinearLayout>
